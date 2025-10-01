@@ -1,4 +1,4 @@
-## Pa page de statut des données
+## Page de statut des données
 
 Elle permet de voir le statut de la gestion des données, d'afficher les opérations faites si une exécution de la suppression des données était lancée maintenant.
 
